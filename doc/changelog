@@ -11,7 +11,8 @@ i18nspector (0.27.2) unstable; urgency=low
     https://github.com/jwilk/i18nspector/issues/18
   * Update RFC URLs.
   * Update Qt documentation URL.
-  * Link to IANA “Special-Use Domain Names” registry instead of (somewhat outdated) RFC 2606.
+  * Link to IANA “Special-Use Domain Names” registry instead of
+    (somewhat outdated) RFC 2606.
   * Disallow trailing newlines in some regexps.
   * Improve the test suite.
 
